@@ -2,16 +2,16 @@
 
 Bu proje, **Ayen Enerji A.Ş. — Akbük RES** (`EIC: 40W000000000675P`) santralinin 2025 yılına ait 8.760 saatlik EPİAŞ ve Open-Meteo verilerini kullanarak, harici kütüphane gerektirmeyen **saf Python 3.12** ile tahmin, teklif optimizasyonu (`0,1 MWh` lot adımı) ve finansal dengesizlik analizi gerçekleştirir.
 
-## Veri Kaynakları ve Depo İçeriği
+## Veri Kaynakları ve Tekrarlanabilirlik
 
-Tüm ham ve işlenmiş CSV dosyaları akademik/ticari olmayan kullanım kapsamında kaynak atfı ile depo ana dizininde paylaşılmıştır (betikler dosyaları aynı klasörde aradığı için doğrudan çalıştırılabilir):
+Üçüncü taraf veri sağlayıcıların (EPİAŞ ve Open-Meteo) lisans ve kullanım şartlarına saygı gereği **ham kaynak CSV dosyaları bu depoda barındırılmamaktadır**. İlgili ham veriler aşağıdaki resmi kaynaklardan ücretsiz/akademik kapsamda indirilerek kodların bulunduğu klasöre eklenebilir:
 
 - **EPİAŞ Şeffaflık Platformu** (`https://seffaflik.epias.com.tr`): Gerçek Zamanlı Üretim (4 çeyrek CSV), KGÜP (4 çeyrek CSV), PTF (CSV) ve SMF (CSV) — `01.01.2025 – 31.12.2025`.
 - **Open-Meteo Historical Weather API** (`https://open-meteo.com/en/docs/historical-weather-api`, *Non-Commercial*): İstenen koordinat `37.4636°K, 27.4123°D` (API grid noktası: `37.434093°K, 27.406916°D, 398 m`, `Europe/Istanbul GMT+3`), saatlik rüzgar hızı/yönü (`10 m` ve `100 m`), hamle (`10 m`), sıcaklık (`2 m`) ve yüzey basıncı.
 
-### Dosyalar
+### Depo İçeriği
 - **Kodlar:** `kontrol.py`, `birlestir.py`, `analiz.py`, `grafik_ve_ozet.py`, `teklif_sistemi.py`
-- **Çıktı CSV'leri:** `akbuk_2025_birlesik.csv`, `akbuk_2025_sonuclar.csv`, `akbuk_2025_aylik_ozet.csv`, `akbuk_2025_guc_egrisi.csv`, `akbuk_2025_teklif_plani.csv`, `akbuk_2025_teklif_ozet.csv`
+- **Özet / Çıktı CSV'leri:** `akbuk_2025_birlesik.csv`, `akbuk_2025_sonuclar.csv`, `akbuk_2025_aylik_ozet.csv`, `akbuk_2025_guc_egrisi.csv`, `akbuk_2025_teklif_plani.csv`, `akbuk_2025_teklif_ozet.csv`
 - **Grafikler:** `grafik_1_guc_egrisi.svg` ... `grafik_6_ornek_gun_teklif.svg`
 
 ### Çalıştırma Sırası (Python 3.12 — ek paket gerekmez)
@@ -92,7 +92,7 @@ python teklif_sistemi.py
 
 ## Lisans, Kullanım Amacı ve Sorumluluk Reddi
 
-Bu depo yalnızca **ticari olmayan akademik ders ödevi** amacıyla hazırlanmıştır; Ayen Enerji A.Ş., EPİAŞ veya Open-Meteo'nun resmi bir çalışması değildir. Proje kapsamındaki Python betikleri (`*.py`) eğitim ve akademik inceleme amacıyla serbestçe incelenebilir. Depoda yer alan üçüncü taraf veri setleri (`*.csv`) bu kapsama dâhil olmayıp **EPİAŞ** ve **Open-Meteo**'nun kendi kullanım şartlarına tabidir. Hak sahipleri tarafından herhangi bir bildirim gelmesi hâlinde ilgili veri dosyaları derhâl kaldırılacaktır.
+Bu depo yalnızca **ticari olmayan akademik ders ödevi** amacıyla hazırlanmıştır; Ayen Enerji A.Ş., EPİAŞ veya Open-Meteo'nun resmi bir çalışması değildir. Proje kapsamındaki Python betikleri (`*.py`) ve grafikler eğitim ve akademik inceleme amacıyla serbestçe incelenebilir. Üçüncü taraf kaynaklardan türetilen tüm veriler ilgili sağlayıcıların (**EPİAŞ** ve **Open-Meteo**) kullanım şartlarına tabidir; herhangi bir hak sahibi bildirimi hâlinde ilgili dosyalar derhâl kaldırılacaktır.
 
 ## Kaynakça ve Yapay Zeka Kullanım Beyanı
 
