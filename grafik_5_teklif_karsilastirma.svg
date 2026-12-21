@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="485" viewBox="0 0 880 485">
+<style>text { font-family: Arial, Helvetica, sans-serif; fill: #1e293b; }</style>
+<rect x="0" y="0" width="880" height="485" fill="#ffffff" rx="8"/>
+<text x="75" y="32" font-size="18" font-weight="bold">Akbük RES (2025) - Teklif Stratejileri Fırsat Kaybı (k = %3)</text>
+<text x="75" y="52" font-size="12" fill="#64748b">İdeal gelire (206,38 M TL) göre yıllık dengesizlik + fiyat fırsat kaybı (Milyon TL, düşük = daha iyi)</text>
+<text x="75" y="70" font-size="11" fill="#475569">Çubuk üstü: Kayıp (M TL) / Net Gelir (M TL)  |  0,1 MWh lot adımlı, 12-katlı LOMO CV (8.760 saat)</text>
+<line x1="75" y1="407.0" x2="850" y2="407.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="65" y="411.0" font-size="11" text-anchor="end">0</text>
+<line x1="75" y1="367.6" x2="850" y2="367.6" stroke="#e2e8f0" stroke-width="1"/>
+<text x="65" y="371.6" font-size="11" text-anchor="end">2</text>
+<line x1="75" y1="328.2" x2="850" y2="328.2" stroke="#e2e8f0" stroke-width="1"/>
+<text x="65" y="332.2" font-size="11" text-anchor="end">4</text>
+<line x1="75" y1="288.9" x2="850" y2="288.9" stroke="#e2e8f0" stroke-width="1"/>
+<text x="65" y="292.9" font-size="11" text-anchor="end">6</text>
+<line x1="75" y1="249.5" x2="850" y2="249.5" stroke="#e2e8f0" stroke-width="1"/>
+<text x="65" y="253.5" font-size="11" text-anchor="end">8</text>
+<line x1="75" y1="210.1" x2="850" y2="210.1" stroke="#e2e8f0" stroke-width="1"/>
+<text x="65" y="214.1" font-size="11" text-anchor="end">10</text>
+<line x1="75" y1="170.8" x2="850" y2="170.8" stroke="#e2e8f0" stroke-width="1"/>
+<text x="65" y="174.8" font-size="11" text-anchor="end">12</text>
+<line x1="75" y1="131.4" x2="850" y2="131.4" stroke="#e2e8f0" stroke-width="1"/>
+<text x="65" y="135.4" font-size="11" text-anchor="end">14</text>
+<line x1="75" y1="92.0" x2="850" y2="92.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="65" y="96.0" font-size="11" text-anchor="end">16</text>
+<rect x="103.4" y="142.1" width="72.3" height="264.9" fill="#94a3b8" rx="3"/>
+<text x="139.6" y="124.1" font-size="12" font-weight="bold" text-anchor="middle">13.46 M</text>
+<text x="139.6" y="137.1" font-size="10" fill="#475569" text-anchor="middle">(Net 192.92)</text>
+<text x="139.6" y="428" font-size="11" font-weight="bold" text-anchor="middle">M1: Güç Eğrisi</text>
+<text x="139.6" y="443" font-size="10" fill="#475569" text-anchor="middle">(Ham)</text>
+<rect x="232.6" y="182.6" width="72.3" height="224.4" fill="#ea580c" rx="3"/>
+<text x="268.8" y="164.6" font-size="12" font-weight="bold" text-anchor="middle">11.40 M</text>
+<text x="268.8" y="177.6" font-size="10" fill="#475569" text-anchor="middle">(Net 194.98)</text>
+<text x="268.8" y="428" font-size="11" font-weight="bold" text-anchor="middle">M3: Ridge</text>
+<text x="268.8" y="443" font-size="10" fill="#475569" text-anchor="middle">(Ham)</text>
+<rect x="361.8" y="185.5" width="72.3" height="221.5" fill="#f59e0b" rx="3"/>
+<text x="397.9" y="167.5" font-size="12" font-weight="bold" text-anchor="middle">11.25 M</text>
+<text x="397.9" y="180.5" font-size="10" fill="#475569" text-anchor="middle">(Net 195.12)</text>
+<text x="397.9" y="428" font-size="11" font-weight="bold" text-anchor="middle">M_Ens (Açık)</text>
+<text x="397.9" y="443" font-size="10" fill="#475569" text-anchor="middle">(S2 Olcek+Ofs)</text>
+<rect x="490.9" y="228.6" width="72.3" height="178.4" fill="#16a34a" rx="3"/>
+<text x="527.1" y="210.6" font-size="12" font-weight="bold" text-anchor="middle">9.06 M</text>
+<text x="527.1" y="223.6" font-size="10" fill="#475569" text-anchor="middle">(Net 197.31)</text>
+<text x="527.1" y="428" font-size="11" font-weight="bold" text-anchor="middle">KGÜP</text>
+<text x="527.1" y="443" font-size="10" fill="#475569" text-anchor="middle">(Ham Plan)</text>
+<rect x="620.1" y="230.6" width="72.3" height="176.4" fill="#0d9488" rx="3"/>
+<text x="656.2" y="212.6" font-size="12" font-weight="bold" text-anchor="middle">8.96 M</text>
+<text x="656.2" y="225.6" font-size="10" fill="#475569" text-anchor="middle">(Net 197.42)</text>
+<text x="656.2" y="428" font-size="11" font-weight="bold" text-anchor="middle">KGÜP + Teklif</text>
+<text x="656.2" y="443" font-size="10" fill="#475569" text-anchor="middle">(S4 Blok News.)</text>
+<rect x="749.2" y="233.8" width="72.3" height="173.2" fill="#7c3aed" rx="3"/>
+<text x="785.4" y="215.8" font-size="12" font-weight="bold" text-anchor="middle">8.80 M</text>
+<text x="785.4" y="228.8" font-size="10" fill="#475569" text-anchor="middle">(Net 197.58)</text>
+<text x="785.4" y="428" font-size="11" font-weight="bold" text-anchor="middle">Hibrit + Teklif</text>
+<text x="785.4" y="443" font-size="10" fill="#475569" text-anchor="middle">(S2 Olcek+Ofs)</text>
+<line x1="75" y1="92" x2="75" y2="407" stroke="#334155" stroke-width="1.2"/>
+<line x1="75" y1="407" x2="850" y2="407" stroke="#334155" stroke-width="1.2"/>
+<text x="22" y="249.5" font-size="12" font-weight="bold" text-anchor="middle" transform="rotate(-90 22 249.5)">Fırsat Kaybı (Milyon TL)</text>
+</svg>

@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="480" viewBox="0 0 880 480">
+<style>text { font-family: Arial, Helvetica, sans-serif; fill: #1e293b; }</style>
+<rect x="0" y="0" width="880" height="480" fill="#ffffff" rx="8"/>
+<text x="70" y="32" font-size="18" font-weight="bold">Akbük RES (2025) - Aylık Gelir Karşılaştırması (k = %3)</text>
+<text x="70" y="51" font-size="12" fill="#64748b">İdeal (sıfır hata), KGÜP ve M3 Ridge net gelirleri (Milyon TL)</text>
+<line x1="75" y1="420.0" x2="855" y2="420.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="65" y="424.0" font-size="11" text-anchor="end">0</text>
+<line x1="75" y1="353.2" x2="855" y2="353.2" stroke="#e2e8f0" stroke-width="1"/>
+<text x="65" y="357.2" font-size="11" text-anchor="end">5</text>
+<line x1="75" y1="286.4" x2="855" y2="286.4" stroke="#e2e8f0" stroke-width="1"/>
+<text x="65" y="290.4" font-size="11" text-anchor="end">10</text>
+<line x1="75" y1="219.6" x2="855" y2="219.6" stroke="#e2e8f0" stroke-width="1"/>
+<text x="65" y="223.6" font-size="11" text-anchor="end">15</text>
+<line x1="75" y1="152.8" x2="855" y2="152.8" stroke="#e2e8f0" stroke-width="1"/>
+<text x="65" y="156.8" font-size="11" text-anchor="end">20</text>
+<line x1="75" y1="86.0" x2="855" y2="86.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="65" y="90.0" font-size="11" text-anchor="end">25</text>
+<rect x="81.5" y="233.9" width="15.6" height="186.1" fill="#64748b" rx="1"/>
+<rect x="99.7" y="246.7" width="15.6" height="173.3" fill="#16a34a" rx="1"/>
+<rect x="117.9" y="245.0" width="15.6" height="175.0" fill="#ea580c" rx="1"/>
+<text x="107.5" y="440" font-size="11" text-anchor="middle">Oca</text>
+<rect x="146.5" y="132.2" width="15.6" height="287.8" fill="#64748b" rx="1"/>
+<rect x="164.7" y="141.4" width="15.6" height="278.6" fill="#16a34a" rx="1"/>
+<rect x="182.9" y="142.3" width="15.6" height="277.7" fill="#ea580c" rx="1"/>
+<text x="172.5" y="440" font-size="11" text-anchor="middle">Şub</text>
+<rect x="211.5" y="243.6" width="15.6" height="176.4" fill="#64748b" rx="1"/>
+<rect x="229.7" y="254.6" width="15.6" height="165.4" fill="#16a34a" rx="1"/>
+<rect x="247.9" y="256.6" width="15.6" height="163.4" fill="#ea580c" rx="1"/>
+<text x="237.5" y="440" font-size="11" text-anchor="middle">Mar</text>
+<rect x="276.5" y="265.3" width="15.6" height="154.7" fill="#64748b" rx="1"/>
+<rect x="294.7" y="275.8" width="15.6" height="144.2" fill="#16a34a" rx="1"/>
+<rect x="312.9" y="277.5" width="15.6" height="142.5" fill="#ea580c" rx="1"/>
+<text x="302.5" y="440" font-size="11" text-anchor="middle">Nis</text>
+<rect x="341.5" y="237.4" width="15.6" height="182.6" fill="#64748b" rx="1"/>
+<rect x="359.7" y="249.4" width="15.6" height="170.6" fill="#16a34a" rx="1"/>
+<rect x="377.9" y="251.2" width="15.6" height="168.8" fill="#ea580c" rx="1"/>
+<text x="367.5" y="440" font-size="11" text-anchor="middle">May</text>
+<rect x="406.5" y="146.8" width="15.6" height="273.2" fill="#64748b" rx="1"/>
+<rect x="424.7" y="157.9" width="15.6" height="262.1" fill="#16a34a" rx="1"/>
+<rect x="442.9" y="165.4" width="15.6" height="254.6" fill="#ea580c" rx="1"/>
+<text x="432.5" y="440" font-size="11" text-anchor="middle">Haz</text>
+<rect x="471.5" y="174.0" width="15.6" height="246.0" fill="#64748b" rx="1"/>
+<rect x="489.7" y="180.4" width="15.6" height="239.6" fill="#16a34a" rx="1"/>
+<rect x="507.9" y="182.5" width="15.6" height="237.5" fill="#ea580c" rx="1"/>
+<text x="497.5" y="440" font-size="11" text-anchor="middle">Tem</text>
+<rect x="536.5" y="153.7" width="15.6" height="266.3" fill="#64748b" rx="1"/>
+<rect x="554.7" y="162.4" width="15.6" height="257.6" fill="#16a34a" rx="1"/>
+<rect x="572.9" y="165.8" width="15.6" height="254.2" fill="#ea580c" rx="1"/>
+<text x="562.5" y="440" font-size="11" text-anchor="middle">Ağu</text>
+<rect x="601.5" y="138.9" width="15.6" height="281.1" fill="#64748b" rx="1"/>
+<rect x="619.7" y="148.3" width="15.6" height="271.7" fill="#16a34a" rx="1"/>
+<rect x="637.9" y="152.3" width="15.6" height="267.7" fill="#ea580c" rx="1"/>
+<text x="627.5" y="440" font-size="11" text-anchor="middle">Eyl</text>
+<rect x="666.5" y="215.0" width="15.6" height="205.0" fill="#64748b" rx="1"/>
+<rect x="684.7" y="221.6" width="15.6" height="198.4" fill="#16a34a" rx="1"/>
+<rect x="702.9" y="226.3" width="15.6" height="193.7" fill="#ea580c" rx="1"/>
+<text x="692.5" y="440" font-size="11" text-anchor="middle">Eki</text>
+<rect x="731.5" y="206.5" width="15.6" height="213.5" fill="#64748b" rx="1"/>
+<rect x="749.7" y="218.1" width="15.6" height="201.9" fill="#16a34a" rx="1"/>
+<rect x="767.9" y="218.8" width="15.6" height="201.2" fill="#ea580c" rx="1"/>
+<text x="757.5" y="440" font-size="11" text-anchor="middle">Kas</text>
+<rect x="796.5" y="135.5" width="15.6" height="284.5" fill="#64748b" rx="1"/>
+<rect x="814.7" y="147.2" width="15.6" height="272.8" fill="#16a34a" rx="1"/>
+<rect x="832.9" y="151.4" width="15.6" height="268.6" fill="#ea580c" rx="1"/>
+<text x="822.5" y="440" font-size="11" text-anchor="middle">Ara</text>
+<line x1="75" y1="86" x2="75" y2="420" stroke="#334155" stroke-width="1.2"/>
+<line x1="75" y1="420" x2="855" y2="420" stroke="#334155" stroke-width="1.2"/>
+<text x="20" y="253.0" font-size="12" font-weight="bold" text-anchor="middle" transform="rotate(-90 20 253.0)">Gelir (Milyon TL)</text>
+<rect x="490" y="62" width="13" height="10" fill="#64748b"/>
+<text x="508" y="71" font-size="11">İdeal Gelir</text>
+<rect x="595" y="62" width="13" height="10" fill="#16a34a"/>
+<text x="613" y="71" font-size="11">KGÜP Net (k=%3)</text>
+<rect x="715" y="62" width="13" height="10" fill="#ea580c"/>
+<text x="733" y="71" font-size="11">M3 Net (k=%3)</text>
+</svg>

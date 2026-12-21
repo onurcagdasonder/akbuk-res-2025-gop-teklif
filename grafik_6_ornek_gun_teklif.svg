@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="480" viewBox="0 0 880 480">
+<style>text { font-family: Arial, Helvetica, sans-serif; fill: #1e293b; }</style>
+<rect x="0" y="0" width="880" height="480" fill="#ffffff" rx="8"/>
+<text x="70" y="32" font-size="18" font-weight="bold">Örnek 24 Saatlik GÖP Teklif Profili (2025-12-27)</text>
+<text x="70" y="51" font-size="12" fill="#64748b">Q4 döneminden en geniş üretim salınımlı gün: gerçek üretim, KGÜP ve optimize teklifler (0,1 MWh lot)</text>
+<line x1="70" y1="418.0" x2="850" y2="418.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="60" y="422.0" font-size="11" text-anchor="end">0</text>
+<line x1="70" y1="363.7" x2="850" y2="363.7" stroke="#e2e8f0" stroke-width="1"/>
+<text x="60" y="367.7" font-size="11" text-anchor="end">5</text>
+<line x1="70" y1="309.3" x2="850" y2="309.3" stroke="#e2e8f0" stroke-width="1"/>
+<text x="60" y="313.3" font-size="11" text-anchor="end">10</text>
+<line x1="70" y1="255.0" x2="850" y2="255.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="60" y="259.0" font-size="11" text-anchor="end">15</text>
+<line x1="70" y1="200.7" x2="850" y2="200.7" stroke="#e2e8f0" stroke-width="1"/>
+<text x="60" y="204.7" font-size="11" text-anchor="end">20</text>
+<line x1="70" y1="146.3" x2="850" y2="146.3" stroke="#e2e8f0" stroke-width="1"/>
+<text x="60" y="150.3" font-size="11" text-anchor="end">25</text>
+<line x1="70" y1="92.0" x2="850" y2="92.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="60" y="96.0" font-size="11" text-anchor="end">30</text>
+<line x1="70.0" y1="92" x2="70.0" y2="418" stroke="#f1f5f9" stroke-width="1"/>
+<text x="70.0" y="438" font-size="11" text-anchor="middle">00:00</text>
+<line x1="137.8" y1="92" x2="137.8" y2="418" stroke="#f1f5f9" stroke-width="1"/>
+<text x="137.8" y="438" font-size="11" text-anchor="middle">02:00</text>
+<line x1="205.7" y1="92" x2="205.7" y2="418" stroke="#f1f5f9" stroke-width="1"/>
+<text x="205.7" y="438" font-size="11" text-anchor="middle">04:00</text>
+<line x1="273.5" y1="92" x2="273.5" y2="418" stroke="#f1f5f9" stroke-width="1"/>
+<text x="273.5" y="438" font-size="11" text-anchor="middle">06:00</text>
+<line x1="341.3" y1="92" x2="341.3" y2="418" stroke="#f1f5f9" stroke-width="1"/>
+<text x="341.3" y="438" font-size="11" text-anchor="middle">08:00</text>
+<line x1="409.1" y1="92" x2="409.1" y2="418" stroke="#f1f5f9" stroke-width="1"/>
+<text x="409.1" y="438" font-size="11" text-anchor="middle">10:00</text>
+<line x1="477.0" y1="92" x2="477.0" y2="418" stroke="#f1f5f9" stroke-width="1"/>
+<text x="477.0" y="438" font-size="11" text-anchor="middle">12:00</text>
+<line x1="544.8" y1="92" x2="544.8" y2="418" stroke="#f1f5f9" stroke-width="1"/>
+<text x="544.8" y="438" font-size="11" text-anchor="middle">14:00</text>
+<line x1="612.6" y1="92" x2="612.6" y2="418" stroke="#f1f5f9" stroke-width="1"/>
+<text x="612.6" y="438" font-size="11" text-anchor="middle">16:00</text>
+<line x1="680.4" y1="92" x2="680.4" y2="418" stroke="#f1f5f9" stroke-width="1"/>
+<text x="680.4" y="438" font-size="11" text-anchor="middle">18:00</text>
+<line x1="748.3" y1="92" x2="748.3" y2="418" stroke="#f1f5f9" stroke-width="1"/>
+<text x="748.3" y="438" font-size="11" text-anchor="middle">20:00</text>
+<line x1="816.1" y1="92" x2="816.1" y2="418" stroke="#f1f5f9" stroke-width="1"/>
+<text x="816.1" y="438" font-size="11" text-anchor="middle">22:00</text>
+<polyline points="70.0,129.4 103.9,105.0 137.8,108.7 171.7,117.5 205.7,115.1 239.6,129.8 273.5,117.6 307.4,116.9 341.3,112.0 375.2,118.5 409.1,333.2 443.0,418.0 477.0,418.0 510.9,418.0 544.8,418.0 578.7,418.0 612.6,391.6 646.5,310.0 680.4,323.0 714.3,327.8 748.3,329.0 782.2,329.0 816.1,325.2 850.0,320.3" fill="none" stroke="#1d4ed8" stroke-width="3.0"/>
+<circle cx="70.0" cy="129.4" r="3.0" fill="#1d4ed8"/>
+<circle cx="103.9" cy="105.0" r="3.0" fill="#1d4ed8"/>
+<circle cx="137.8" cy="108.7" r="3.0" fill="#1d4ed8"/>
+<circle cx="171.7" cy="117.5" r="3.0" fill="#1d4ed8"/>
+<circle cx="205.7" cy="115.1" r="3.0" fill="#1d4ed8"/>
+<circle cx="239.6" cy="129.8" r="3.0" fill="#1d4ed8"/>
+<circle cx="273.5" cy="117.6" r="3.0" fill="#1d4ed8"/>
+<circle cx="307.4" cy="116.9" r="3.0" fill="#1d4ed8"/>
+<circle cx="341.3" cy="112.0" r="3.0" fill="#1d4ed8"/>
+<circle cx="375.2" cy="118.5" r="3.0" fill="#1d4ed8"/>
+<circle cx="409.1" cy="333.2" r="3.0" fill="#1d4ed8"/>
+<circle cx="443.0" cy="418.0" r="3.0" fill="#1d4ed8"/>
+<circle cx="477.0" cy="418.0" r="3.0" fill="#1d4ed8"/>
+<circle cx="510.9" cy="418.0" r="3.0" fill="#1d4ed8"/>
+<circle cx="544.8" cy="418.0" r="3.0" fill="#1d4ed8"/>
+<circle cx="578.7" cy="418.0" r="3.0" fill="#1d4ed8"/>
+<circle cx="612.6" cy="391.6" r="3.0" fill="#1d4ed8"/>
+<circle cx="646.5" cy="310.0" r="3.0" fill="#1d4ed8"/>
+<circle cx="680.4" cy="323.0" r="3.0" fill="#1d4ed8"/>
+<circle cx="714.3" cy="327.8" r="3.0" fill="#1d4ed8"/>
+<circle cx="748.3" cy="329.0" r="3.0" fill="#1d4ed8"/>
+<circle cx="782.2" cy="329.0" r="3.0" fill="#1d4ed8"/>
+<circle cx="816.1" cy="325.2" r="3.0" fill="#1d4ed8"/>
+<circle cx="850.0" cy="320.3" r="3.0" fill="#1d4ed8"/>
+<polyline points="70.0,200.7 103.9,168.1 137.8,178.9 171.7,168.1 205.7,168.1 239.6,157.2 273.5,157.2 307.4,157.2 341.3,157.2 375.2,157.2 409.1,157.2 443.0,157.2 477.0,187.6 510.9,200.7 544.8,363.7 578.7,374.5 612.6,418.0 646.5,276.7 680.4,211.5 714.3,162.6 748.3,157.2 782.2,157.2 816.1,157.2 850.0,222.4" fill="none" stroke="#16a34a" stroke-width="2.2" stroke-dasharray="6,4"/>
+<polyline points="70.0,298.5 103.9,285.4 137.8,276.7 171.7,290.9 205.7,276.7 239.6,248.5 273.5,267.0 307.4,264.8 341.3,255.0 375.2,184.4 409.1,151.8 443.0,159.4 477.0,178.9 510.9,172.4 544.8,184.4 578.7,195.2 612.6,214.8 646.5,199.6 680.4,193.1 714.3,168.1 748.3,128.9 782.2,124.6 816.1,117.0 850.0,127.9" fill="none" stroke="#ea580c" stroke-width="2.4"/>
+<polyline points="70.0,198.5 103.9,164.8 137.8,173.5 171.7,165.9 205.7,163.7 239.6,147.4 273.5,150.7 307.4,150.7 341.3,148.5 375.2,134.4 409.1,127.9 443.0,130.0 477.0,162.6 510.9,173.5 544.8,327.8 578.7,339.8 612.6,384.3 646.5,249.6 680.4,187.6 714.3,136.6 748.3,123.5 782.2,122.4 816.1,121.3 850.0,184.4" fill="none" stroke="#7c3aed" stroke-width="2.2" stroke-dasharray="3,3"/>
+<line x1="70" y1="73" x2="94" y2="73" stroke="#1d4ed8" stroke-width="3.0"/>
+<text x="100" y="77" font-size="11">Gerçek Üretim</text>
+<line x1="215" y1="73" x2="239" y2="73" stroke="#16a34a" stroke-width="2.2" stroke-dasharray="6,4"/>
+<text x="245" y="77" font-size="11">KGÜP (Ham Plan)</text>
+<line x1="375" y1="73" x2="399" y2="73" stroke="#ea580c" stroke-width="2.4"/>
+<text x="405" y="77" font-size="11">M_Ens Teklif (S2 Olcek+Ofs)</text>
+<line x1="595" y1="73" x2="619" y2="73" stroke="#7c3aed" stroke-width="2.2" stroke-dasharray="3,3"/>
+<text x="625" y="77" font-size="11">Hibrit Teklif (S2 Olcek+Ofs)</text>
+<line x1="70" y1="92" x2="70" y2="418" stroke="#334155" stroke-width="1.2"/>
+<line x1="70" y1="418" x2="850" y2="418" stroke="#334155" stroke-width="1.2"/>
+<text x="460.0" y="462" font-size="12" font-weight="bold" text-anchor="middle">Günün Saati (GMT+3)</text>
+<text x="20" y="255.0" font-size="12" font-weight="bold" text-anchor="middle" transform="rotate(-90 20 255.0)">Enerji / Teklif (MWh)</text>
+</svg>
